@@ -1,0 +1,213 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Tahoma,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 10px;
+font-size:18px;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+url("https://share.google/AlEII5B1FczmclF3d");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:22px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#ff4081;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin:60px 0 30px;
+}
+
+.upload{
+text-align:center;
+padding:30px;
+}
+
+input[type=file]{
+display:none;
+}
+
+.upload-btn{
+background:#ff4081;
+padding:15px 25px;
+color:white;
+border-radius:10px;
+cursor:pointer;
+display:inline-block;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+cursor:pointer;
+}
+
+.card button{
+width:100%;
+padding:12px;
+background:red;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+.about{
+padding:80px 10%;
+text-align:center;
+background:white;
+}
+
+.memories{
+padding:80px 10%;
+background:#eee;
+text-align:center;
+}
+
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:80%;
+max-width:700px;
+padding:15px;
+margin:10px;
+}
+
+.contact button{
+padding:15px 30px;
+background:#111;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.viewer{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.95);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.viewer img{
+max-width:90%;
+max-height:90%;
+border-radius:15px;
+}
+
+.close{
+position:absolute;
+top:20px;
+right:30px;
+font-size:40px;
+color:white;
+cursor:pointer;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+
+.dark{
+background:#111;
+color:white;
+}
+
+.dark .card{
+background:#222;
+color:white;
+}
+
+.dark .about,
+.dark .memories{
+background:#1a1a1a;
+}
+
+#themeBtn{
+padding:10px 15px;
+cursor:pointer;
+border:none;
+border-radius:8px;
+}
